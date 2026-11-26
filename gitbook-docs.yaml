@@ -1,0 +1,12 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+version: 1
+site:
+  title: "Create applications with the Copilot CLI"
+  structure:
+    - type: space
+      key: space-copilot-cli
+      title: "Create applications with the Copilot CLI"
+      path: copilot-cli
+      default: true
+      content:
+        directory: ./
